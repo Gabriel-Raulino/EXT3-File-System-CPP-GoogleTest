@@ -1,0 +1,21 @@
+# Build outputs & compiled binaries
+build/
+main
+*.o
+*.out
+
+# Temporary disk images generated when running the GoogleTest suite
+*.solucao
+*-solucao.bin
+
+# IDE & editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
